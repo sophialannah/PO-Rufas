@@ -1,15 +1,31 @@
-# Roteiro individual — Anderson
+# Roteiro individual — Anderson · 02:30–05:00
 
-Siga o [cronograma completo](roteiro_completo.md). O conteúdo abaixo pertence à versão dinâmica validada; os roteiros anteriores estão preservados no histórico documental.
+Meta de ensaio: **150 segundos**, incluindo navegação. Reserve cerca de 45–50 segundos para cliques, leitura e carregamento. Deixe servidor e telas preparados.
 
-## 00:45–01:45 — Slide 2 — arquitetura
+## 02:30–03:10 · Slide 3 e frontend · Cenário estático
 
-HerdManager configura o otimizador de cada curral. A cada dia, Pen recebe requisitos atualizados e chama o método escolhido. O HiGHS devolve uma candidata no contrato nativo, que é conferida no modelo nutricional original. FeedManager atende os pedidos e retira estoque real; o observador registra, sem fazer outra dedução. Growing, close_up e lactação usam suas próprias restrições. Bezerros seguem uma rotina prescrita, fora do otimizador. O exclusivo não tem fallback para SLSQP.
+Aqui selecionamos o animal e carregamos os quatro ingredientes validados, incluindo o fosfato bicálcico. Os preços são demonstrativos.
 
-## 03:35–04:25 — Demonstração — resultado
+Vou executar a otimização de um dia. A tela apresenta a dieta, o custo e a avaliação nutricional. Os mínimos de fósforo e cálcio são obrigatórios. O diagnóstico NASEM é complementar e não altera a otimização NRC.
 
-O ano controlado registrou 2.319,34875854 unidades monetárias no SLSQP e 2.316,45106770 no exclusivo: redução de 0,1249355%, com preços demonstrativos. O leite foi 140.223,666523 quilos em ambos. O exclusivo teve 1.002 formulações HiGHS e nenhuma chamada SLSQP. Foram 959 convergentes e 43 viáveis sem convergência. Há 998 curral-dias adultos aprovados, mas também 252 registros de bezerros não aprovados em cada estratégia. Não afirmamos aprovação do rebanho inteiro.
+[Carregar cenário, executar e abrir Resultados. Aguardar o processamento real. Mostrar o parecer completo, mesmo se houver aviso.]
 
-## 04:25–05:00 — Slide 4 — validação e limites
+## 03:10–03:55 · Frontend · Ano já calculado
 
-A referência computacional tem 969 testes aprovados, incluindo um ano exclusivo real. A base anterior de 954 casos foi conferida em cópia isolada, com venv nova; os 15 novos casos passaram na revisão de usabilidade. A solução não certifica ótimo global não linear nem vantagem econômica universal. Permanecem limitações dos coeficientes minerais, da resposta biológica e dos indicadores de bezerros. As evidências históricas foram preservadas. Encerramos a apresentação e iniciamos cinco minutos de perguntas.
+Agora abro Simulação anual e carrego as evidências de 365 dias. A tela identifica que são resultados arquivados, sem executar outro ano.
+
+Os cartões comparam os custos e calculam qual estratégia foi mais econômica. Neste cenário, o PO-RuFaS exclusivo teve menor custo. Aqui vemos a diferença percentual e os gráficos diários.
+
+[Carregar o conjunto controlado, mostrar cartões; habilitar detalhes do exclusivo e abrir as séries. Não clicar em iniciar simulação dinâmica.]
+
+## 03:55–04:45 · Slide 4 · Resultados
+
+O custo passou de 2.319,35 para 2.316,45 unidades monetárias: redução próxima de 0,125%. A produção de leite registrada foi igual.
+
+Foram 1.002 formulações HiGHS, sem chamadas SLSQP. Dessas, 959 convergiram e 43 mantiveram soluções viáveis sem convergência.
+
+Tivemos 998 curral-dias adultos aprovados. As reprovações do SLSQP incluem resíduos numéricos e não devem ser tratadas automaticamente como deficiências importantes. Bezerros seguem outra rotina e tiveram 252 registros não aprovados em cada estratégia.
+
+## 04:45–05:00 · Slide 4 · Conclusão
+
+A validação tem 969 testes aprovados. Demonstramos a integração no cenário NRC estudado, com preços demonstrativos. Não afirmamos ótimo global nem vantagem econômica universal. Obrigado. Agora temos cinco minutos para as perguntas.

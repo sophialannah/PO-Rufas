@@ -1,52 +1,79 @@
-# Roteiro completo — versão final
+# Roteiro completo · cinco minutos + cinco de arguição
 
-Quatro slides; **300 segundos de exposição/demonstração + 300 segundos de perguntas**. Tempos são metas de ensaio, não gravações medidas. Os números oficiais e limites estão em [resultados validados](resultados_validados.md).
+**Pesquisa Operacional — Sophia Lannah Beatriz Ferreira de Sousa e Anderson Alberto da Costa Silva.**
 
-| Intervalo | Etapa | Responsável | Duração |
+| Intervalo | Slide/atividade | Pessoa | Duração |
 |---|---|---|---:|
-| 00:00–00:45 | Slide 1 — objetivo | Sophia | 45 s |
-| 00:45–01:45 | Slide 2 — arquitetura | Anderson | 60 s |
-| 01:45–03:00 | Slide 3 — modelos | Sophia | 75 s |
-| 03:00–03:35 | Demonstração — seleção | Sophia | 35 s |
-| 03:35–04:25 | Demonstração — resultado | Anderson | 50 s |
-| 04:25–05:00 | Slide 4 — validação e limites | Anderson | 35 s |
+| 00:00–00:45 | 1 · contexto e objetivo | Sophia | 45 s |
+| 00:45–02:00 | 2 · modelo, LP e SLP | Sophia | 75 s |
+| 02:00–02:30 | 3 · integração e transição | Sophia | 30 s |
+| 02:30–03:10 | 3 + frontend · um dia estático | Anderson | 40 s |
+| 03:10–03:55 | Frontend · ano arquivado, cartões e gráficos | Anderson | 45 s |
+| 03:55–04:45 | 4 · resultados e interpretação | Anderson | 50 s |
+| 04:45–05:00 | 4 · conclusão | Anderson | 15 s |
+| 05:00–10:00 | Arguição | Ambos | 300 s |
 
-## 00:00–00:45 — Slide 1 — objetivo
+**150 segundos por pessoa, incluindo demonstração; 300 segundos de exposição.** O tempo é uma meta de ensaio, não duração oral medida. Cronometre as falas e navegação; o processamento pode variar. Reserve cerca de 45–50 segundos da parte de Anderson para cliques e espera. Não execute os 365 dias. Prepare capturas reais como alternativa.
 
-**Sophia — 45 segundos**
+## Fala completa · Sophia
 
-Nosso projeto integra um otimizador de dietas ao RuFaS. Mantivemos o LP estático e acrescentamos programação linear sequencial no ciclo real da fazenda. O cenário NRC completou 365 dias com formulação, evolução animal, compras, consumo e baixa de estoque. Os dados de composição vêm do simulador; os preços são demonstrativos. A contribuição é uma integração verificável, sem alterar a biologia para criar resultados.
+Meta de ensaio: **150 segundos**, com pausas para apontar as equações. A duração real depende do ritmo; cronometre antes da apresentação.
 
-## 00:45–01:45 — Slide 2 — arquitetura
+## 00:00–00:45 · Slide 1 · Contexto e objetivo
 
-**Anderson — 60 segundos**
+Bom dia. Somos Sophia e Anderson e este é o PO-RuFaS, nosso projeto de Pesquisa Operacional. O RuFaS é um simulador de sistemas de produção leiteira. Nosso problema é escolher as quantidades de alimentos para atender às exigências nutricionais com o menor custo.
 
-HerdManager configura o otimizador de cada curral. A cada dia, Pen recebe requisitos atualizados e chama o método escolhido. O HiGHS devolve uma candidata no contrato nativo, que é conferida no modelo nutricional original. FeedManager atende os pedidos e retira estoque real; o observador registra, sem fazer outra dedução. Growing, close_up e lactação usam suas próprias restrições. Bezerros seguem uma rotina prescrita, fora do otimizador. O exclusivo não tem fallback para SLSQP.
+Mantivemos o simulador e desenvolvemos a otimização com HiGHS. Temos um cenário estático de um dia e uma integração dinâmica de 365 dias. No cenário NRC validado, o modo exclusivo substituiu as chamadas do otimizador SLSQP original.
 
-## 01:45–03:00 — Slide 3 — modelos
+## 00:45–02:00 · Slide 2 · Modelo matemático
 
-**Sophia — 75 segundos**
+Na função objetivo, minimizamos a soma do preço de cada ingrediente multiplicado pela quantidade escolhida. Essas quantidades são as variáveis de decisão.
 
-No LP estático, as quantidades em matéria natural são as variáveis; composição e metas de PB e NEL são fixas. O custo é a soma de preço vezes quantidade. No modelo dinâmico, o contrato é em matéria seca e as restrições nutricionais originais podem ser não lineares. Calculamos aproximações locais e resolvemos LPs dentro de uma região de confiança. A candidata precisa passar nas funções originais após arredondamento. A busca continua além da primeira aprovação e conserva a melhor solução viável. Os tetos totais de cálcio e fósforo NRC 2005 são iguais para os dois solvers controlados; os requisitos absorvíveis continuam NRC 2001. Ótimo de um LP local não significa ótimo global do modelo não linear.
+No modelo estático, usamos quilos de matéria natural por animal e por dia. Os coeficientes representam a composição dos alimentos; os limites representam exigências nutricionais, estoque e inclusão. Precisamos respeitar matéria seca, proteína, energia, fibra, fósforo e cálcio absorvíveis.
 
-## 03:00–03:35 — Demonstração — seleção
+Como os coeficientes são fixos, o custo e as restrições formam um problema de programação linear, resolvido pelo HiGHS.
 
-**Sophia — 35 segundos**
+No modelo dinâmico, parte dos cálculos nutricionais depende da própria dieta. Usamos programação linear sequencial: construímos aproximações locais, resolvemos LPs e conferimos a candidata nas funções originais. Limitamos o tamanho das mudanças e guardamos a melhor solução viável.
 
-Em Ingredientes, carregamos o cenário validado com quatro alimentos; a multisseleção preserva os parâmetros e destaca pendências. P e Ca são obrigatórios; NASEM fica avançado e separado do NRC. Em Simulação anual, carregamos as evidências de 365 dias sem reexecutá-las. Os cartões mostram custos e diferenças reais, identificando dinamicamente a estratégia mais econômica. O exclusivo segue sem fallback.
+O SLSQP trabalha diretamente com restrições não lineares locais. O ótimo de um LP não garante o ótimo global do modelo dinâmico.
 
-## 03:35–04:25 — Demonstração — resultado
+## 02:00–02:30 · Slide 3 · Integração e transição
 
-**Anderson — 50 segundos**
+No ciclo anual, o RuFaS atualiza as exigências, chama a formulação e avalia a dieta. Depois registra alimentação, consumo e baixa de estoque, acumulando o custo e avançando para o próximo dia. O contrato nativo usa matéria seca, com conversão explícita de unidades.
 
-O ano controlado registrou 2.319,34875854 unidades monetárias no SLSQP e 2.316,45106770 no exclusivo: redução de 0,1249355%, com preços demonstrativos. O leite foi 140.223,666523 quilos em ambos. O exclusivo teve 1.002 formulações HiGHS e nenhuma chamada SLSQP. Foram 959 convergentes e 43 viáveis sem convergência. Há 998 curral-dias adultos aprovados, mas também 252 registros de bezerros não aprovados em cada estratégia. Não afirmamos aprovação do rebanho inteiro.
+Agora o Anderson vai mostrar o cenário de um dia e carregar os resultados anuais que já calculamos, sem esperar outra simulação de 365 dias.
 
-## 04:25–05:00 — Slide 4 — validação e limites
+## Fala completa · Anderson
 
-**Anderson — 35 segundos**
+Meta de ensaio: **150 segundos**, incluindo navegação. Reserve cerca de 45–50 segundos para cliques, leitura e carregamento. Deixe servidor e telas preparados.
 
-A referência computacional tem 969 testes aprovados, incluindo um ano exclusivo real. A base anterior de 954 casos foi conferida em cópia isolada, com venv nova; os 15 novos casos passaram na revisão de usabilidade. A solução não certifica ótimo global não linear nem vantagem econômica universal. Permanecem limitações dos coeficientes minerais, da resposta biológica e dos indicadores de bezerros. As evidências históricas foram preservadas. Encerramos a apresentação e iniciamos cinco minutos de perguntas.
+## 02:30–03:10 · Slide 3 e frontend · Cenário estático
 
-## 05:00–10:00 — perguntas
+Aqui selecionamos o animal e carregamos os quatro ingredientes validados, incluindo o fosfato bicálcico. Os preços são demonstrativos.
 
-Sophia conduz modelagem e unidades; Anderson, integração e validação. Ambos devem estudar as limitações e o [banco de perguntas](perguntas_e_respostas.md). Encerrar a atividade às 10:00.
+Vou executar a otimização de um dia. A tela apresenta a dieta, o custo e a avaliação nutricional. Os mínimos de fósforo e cálcio são obrigatórios. O diagnóstico NASEM é complementar e não altera a otimização NRC.
+
+[Carregar cenário, executar e abrir Resultados. Aguardar o processamento real. Mostrar o parecer completo, mesmo se houver aviso.]
+
+## 03:10–03:55 · Frontend · Ano já calculado
+
+Agora abro Simulação anual e carrego as evidências de 365 dias. A tela identifica que são resultados arquivados, sem executar outro ano.
+
+Os cartões comparam os custos e calculam qual estratégia foi mais econômica. Neste cenário, o PO-RuFaS exclusivo teve menor custo. Aqui vemos a diferença percentual e os gráficos diários.
+
+[Carregar o conjunto controlado, mostrar cartões; habilitar detalhes do exclusivo e abrir as séries. Não clicar em iniciar simulação dinâmica.]
+
+## 03:55–04:45 · Slide 4 · Resultados
+
+O custo passou de 2.319,35 para 2.316,45 unidades monetárias: redução próxima de 0,125%. A produção de leite registrada foi igual.
+
+Foram 1.002 formulações HiGHS, sem chamadas SLSQP. Dessas, 959 convergiram e 43 mantiveram soluções viáveis sem convergência.
+
+Tivemos 998 curral-dias adultos aprovados. As reprovações do SLSQP incluem resíduos numéricos e não devem ser tratadas automaticamente como deficiências importantes. Bezerros seguem outra rotina e tiveram 252 registros não aprovados em cada estratégia.
+
+## 04:45–05:00 · Slide 4 · Conclusão
+
+A validação tem 969 testes aprovados. Demonstramos a integração no cenário NRC estudado, com preços demonstrativos. Não afirmamos ótimo global nem vantagem econômica universal. Obrigado. Agora temos cinco minutos para as perguntas.
+
+
+[PowerPoint](apresentacao_po_rufas_final.pptx) · [PDF](apresentacao_po_rufas_final.pdf) · [Demonstração](guia_demonstracao_web.md) · [Perguntas](perguntas_e_respostas.md).

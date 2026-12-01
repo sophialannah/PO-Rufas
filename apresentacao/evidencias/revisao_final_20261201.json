@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-01",
+  "base": "f77e634374a74bdff3c715a91d9ec3929db72dd4",
+  "branch": "main",
+  "files": [
+    {
+      "path": "apresentacao/README.md",
+      "bytes": 3438,
+      "sha256": "25be6bb3ecf9f798026ef023ac1e89f4798c755bdb6d66f6ca7d9e348d525315"
+    },
+    {
+      "path": "apresentacao/apresentacao_po_rufas_final.pdf",
+      "bytes": 256746,
+      "sha256": "05a5101450b707b2db023028f452bbf8b8582c76a7e193e7c066c8d7c1c839bb"
+    },
+    {
+      "path": "apresentacao/apresentacao_po_rufas_final.pptx",
+      "bytes": 72526,
+      "sha256": "5369eabd5091e587513d4148021e6843f795ff4f9db913c09d05b46b3d9227b9"
+    },
+    {
+      "path": "apresentacao/auditar_publicacao.py",
+      "bytes": 3683,
+      "sha256": "03c79f3d26db39f57aaa58d89fbd76396a79f86eb8f01a83ec767bdf1cadbfc3"
+    },
+    {
+      "path": "apresentacao/cartoes_consulta.md",
+      "bytes": 1095,
+      "sha256": "77a31acaf4c73659000b7452d919ef471393521bd3f2691ded7f3be9506f669c"
+    },
+    {
+      "path": "apresentacao/checklist_apresentacao.md",
+      "bytes": 1200,
+      "sha256": "ded622be0466b6ea4c04183105fe0cf856928c17f1c1b300998fc8702599c051"
+    },
+    {
+      "path": "apresentacao/evidencias/auditoria_github_20261201/arvores_e_componentes.json",
+      "bytes": 2342,
+      "sha256": "c46512d4f261f45b9be739d3430af07f42b8b888d1890c39a17a612fa6f6dd87"
+    },
+    {
+      "path": "apresentacao/evidencias/auditoria_github_20261201/github.json",
+      "bytes": 2398,
+      "sha256": "bb3334b11f64199eaff175f26ded5cf83410e24cdb72973d4277512fc40028a3"
+    },
+    {
+      "path": "apresentacao/evidencias/auditoria_github_20261201/links_documentacao.json",
+      "bytes": 155,
+      "sha256": "6acbe05360d4b80459417d23b266b48fa263e3d591454c2c2e64a1751cb233e9"
+    },
+    {
+      "path": "apresentacao/evidencias/auditoria_github_20261201/resultados_reconferidos.json",
+      "bytes": 2375,
+      "sha256": "50719e5f26adc7ed77bfeabb9e10ed359d97544f6c8792e835ffeeac1a05f774"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/cenario_validado.png",
+      "bytes": 121268,
+      "sha256": "2f78bd061416d4ab78b91b9d21f73de3b44525b36c2d264855b9687430f19e7d"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/comparacao_economica.png",
+      "bytes": 133979,
+      "sha256": "eb8b0ae478be696de8a57004d8be54a0aa036918cbc656662f9322ecf79fd493"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/dieta_estatica.png",
+      "bytes": 98997,
+      "sha256": "4b08c898fcc9e3e81d5f6bcdc7c28d55b9a527af88cd363f921647329a14c3bd"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/graficos_exclusivo.png",
+      "bytes": 106251,
+      "sha256": "79c07ee4ffcb9c13bd5a52d6e60056e74aeb1d602e650e84f3b793806f6b9df6"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/ingredientes.png",
+      "bytes": 116360,
+      "sha256": "d4c02e815db9e284a4f7dbe2273a86dbf7713072d2ca49b02099e241d315f259"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/manifesto.json",
+      "bytes": 433,
+      "sha256": "a14b23cbec1d0594bff54e63c30e943be573bdc27ab1614a9492c2555ad6d8bb"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/nasem_avancado.png",
+      "bytes": 108910,
+      "sha256": "fa2f049d4d2f8c008c8a4ccc7471ba1c386695769752fc70ff4853afbfa6cdb3"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/otimizacao_nrc.png",
+      "bytes": 96429,
+      "sha256": "c2de92c413d238f0829060ec45a47223611bb0b0f9e74d92f22083fdbe9a7c97"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/resultado_estatico.png",
+      "bytes": 125388,
+      "sha256": "dbaaa0ccb02a603566933be57057ae6dcbf74ccc17935c0a1b37a3c67033aff5"
+    },
+    {
+      "path": "apresentacao/evidencias/demonstracao_20261201/resultados_arquivados.png",
+      "bytes": 137835,
+      "sha256": "b2e046ea8e1b4e926031ad0083ebdf4796201fa2619021a96db6f9deea1b9671"
+    },
+    {
+      "path": "apresentacao/evidencias/formulas_20261201/estoque.png",
+      "bytes": 15831,
+      "sha256": "ca231908d669884139a698a9e9a00c20ce1e3af5fa69cb72334b8da9ca15b00a"
+    },
+    {
+      "path": "apresentacao/evidencias/formulas_20261201/nutrientes.png",
+      "bytes": 12487,
+      "sha256": "d81cf3d62f634237b34e87b1a2e0aa7465b1effa914aeeba13759e93338cfa9e"
+    },
+    {
+      "path": "apresentacao/evidencias/formulas_20261201/objetivo.png",
+      "bytes": 11137,
+      "sha256": "b301a4e9b8bf937da018bfcd2cfacc407bfb349e75f7073614d7e2c7da7b0307"
+    },
+    {
+      "path": "apresentacao/evidencias/historico_20261201/apresentacao_po_rufas_final.pdf",
+      "bytes": 256756,
+      "sha256": "e55e139afc84e7775d06efadfb6400e73fdb80e44f5b698015a03900c85f5f37"
+    },
+    {
+      "path": "apresentacao/evidencias/historico_20261201/apresentacao_po_rufas_final.pptx",
+      "bytes": 32968,
+      "sha256": "fb2abc24922aea24603bb73667fb2d255cc050cb7445369b2beb06f14acf291d"
+    },
+    {
+      "path": "apresentacao/evidencias/verificacao_final_20261201.json",
+      "bytes": 334,
+      "sha256": "c009a93639bd3aa05c62409d7cecedf4aafa054e513627340e2dfca15f6e083e"
+    },
+    {
+      "path": "apresentacao/exportar_apresentacao_final.ps1",
+      "bytes": 1840,
+      "sha256": "906e04f0a679247bf2d7482752d5bd674eb1bf91572cbee34758206603498de7"
+    },
+    {
+      "path": "apresentacao/gerar_apresentacao_academica.py",
+      "bytes": 6594,
+      "sha256": "a1df5294bc4971b82ab29493a03e1abeb19e4301867aa10e227c842cba47732c"
+    },
+    {
+      "path": "apresentacao/guia_demonstracao_web.md",
+      "bytes": 2189,
+      "sha256": "b547f865b9286ab7c10feba9c9751b96677c283c37eac310c762624d3062d222"
+    },
+    {
+      "path": "apresentacao/perguntas_e_respostas.md",
+      "bytes": 6946,
+      "sha256": "929fe05e134d855c9925f716fe20d8575f6f2c2da30af3ab38d725ea78f66f49"
+    },
+    {
+      "path": "apresentacao/previas_final_20261201/Slide1.PNG",
+      "bytes": 39639,
+      "sha256": "d407ec8d3e9a462438f4370181f1c164dec5fa6540a04e6194ac69fa2bf3d66f"
+    },
+    {
+      "path": "apresentacao/previas_final_20261201/Slide2.PNG",
+      "bytes": 99905,
+      "sha256": "042784b879c839af8e74bf21419920e44071400723e1cc3b6ad15a36a12f929b"
+    },
+    {
+      "path": "apresentacao/previas_final_20261201/Slide3.PNG",
+      "bytes": 59825,
+      "sha256": "ff7dbea8a087e892ccf90b00910b947a4e0ce0741fbd9bce951a04e3f8f65385"
+    },
+    {
+      "path": "apresentacao/previas_final_20261201/Slide4.PNG",
+      "bytes": 70032,
+      "sha256": "d60f46968ad60e190052972ebaa74ad8c207dd74a80e9101c261ab3b53ca1c4f"
+    },
+    {
+      "path": "apresentacao/previas_pdf_20261201/pagina_1.png",
+      "bytes": 92424,
+      "sha256": "076b3ea4bfe9dee20a66dae942c129f1f942b5b11357f1752d5c93fec3a4e73b"
+    },
+    {
+      "path": "apresentacao/previas_pdf_20261201/pagina_2.png",
+      "bytes": 108387,
+      "sha256": "5daaee89863a07e42df32b214b1b3247e9e9c70dcec37151467396f6aff71168"
+    },
+    {
+      "path": "apresentacao/previas_pdf_20261201/pagina_3.png",
+      "bytes": 87216,
+      "sha256": "75b42ab32fb13b1e0b5e0baaa245164189d81f288cdc2f6a2e081996aebd8fb3"
+    },
+    {
+      "path": "apresentacao/previas_pdf_20261201/pagina_4.png",
+      "bytes": 103999,
+      "sha256": "0497aad8b398a667b31bd13e475e59308388993245372720a980049fbe2a9eca"
+    },
+    {
+      "path": "apresentacao/roteiro_anderson.md",
+      "bytes": 2179,
+      "sha256": "278755cdcafb129e3766b5d77b4656ac4444d5dc84b89f5ec59f7e4377e32909"
+    },
+    {
+      "path": "apresentacao/roteiro_completo.md",
+      "bytes": 5738,
+      "sha256": "80a05cb85dd7db171daa011ced07cecd4f83e5844dd1ca1536fc255c8ccd0add"
+    },
+    {
+      "path": "apresentacao/roteiro_sophia.md",
+      "bytes": 2316,
+      "sha256": "50a9206de92b8606699eca21db6b710f23c2a55a1d1b31a9df94cf7be44fcc8b"
+    },
+    {
+      "path": "apresentacao/simulacao_arguicao.md",
+      "bytes": 898,
+      "sha256": "8f3592dae5531dd10a96b3d6b7c6fd99bc9960166bc4a9a4a99e5669f903f263"
+    },
+    {
+      "path": "docs/apresentacao_projeto.md",
+      "bytes": 1369,
+      "sha256": "a6c5ba11659a5a7eaba0c9baed74bfc8c5657c5321a3564a2e2eba3c593a33b7"
+    },
+    {
+      "path": "docs/auditoria_github_final.md",
+      "bytes": 10073,
+      "sha256": "24298fdb98b6d56619060c18dcf791981e64e4db6ff96e26a66e9c9cd5d4250f"
+    }
+  ],
+  "manifest_self": "apresentacao/evidencias/revisao_final_20261201.json",
+  "manifest_self_hash": "omitted to avoid circular hash",
+  "file_count": 45,
+  "total_bytes": 2422890,
+  "validation": {
+    "slides": 4,
+    "pdf_pages": 4,
+    "aspect_ratio": "16:9",
+    "text_overflow_candidates": 0,
+    "broken_relative_links": 0,
+    "personal_paths_or_token_patterns": 0,
+    "spoken_words": {
+      "sophia": 288,
+      "anderson": 209
+    },
+    "timing_seconds": {
+      "sophia": 150,
+      "anderson": 150,
+      "questions": 300
+    },
+    "timing_status": "planned; rehearse with stopwatch",
+    "pdf_visual_review": "all four rendered pages inspected",
+    "scientific_source_changes": 0,
+    "annual_simulations_run": 0
+  },
+  "staging_performed": false,
+  "commit_performed": false,
+  "push_performed": false
+}

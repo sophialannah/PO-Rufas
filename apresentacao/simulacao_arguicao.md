@@ -1,14 +1,13 @@
-# Arguição — cinco minutos adicionais
+# Arguição · 05:00–10:00
 
-Seis rodadas de aproximadamente 50 segundos, incluindo pergunta, resposta e transição. Os tempos são metas de ensaio. Iniciar após os cinco minutos de exposição.
+Cinco minutos adicionais à exposição, sem novos slides principais. O professor escolhe as perguntas; ambos devem conhecer todo o modelo.
 
-| Intervalo | Responsável | Pergunta e pontos da resposta |
+| Intervalo | Pessoa inicial | Questão de ensaio |
 |---|---|---|
-| 00:00–00:50 | Sophia | Diferença entre LP estático e SLP dinâmica: coeficientes fixos versus aproximações locais verificadas no modelo original; sem ótimo global não linear |
-| 00:50–01:40 | Anderson | Integração real: HerdManager, Pen, requisitos por dia, FeedManager e baixa física; bezerros fora do otimizador |
-| 01:40–02:30 | Sophia | Convergência: 959 convergentes, 43 candidatas viáveis preservadas sem convergência; primeira aprovação não encerra busca |
-| 02:30–03:20 | Anderson | Resultado controlado: 2.319,34875854 versus 2.316,45106770 UM, redução 0,1249355%; preços demonstrativos |
-| 03:20–04:10 | Sophia | Nutrição: mínimos absorvíveis NRC, tetos totais NRC 2005; separar adultos dos 252 registros de bezerros não aprovados |
-| 04:10–05:00 | Anderson | Reprodução isolada, 969 testes de referência e limitações: não há superioridade universal, certificação completa ou validação de todos os cenários |
+| 05:00–06:00 | Sophia | Objetivo, variáveis e linearidade |
+| 06:00–07:00 | Sophia | HiGHS, SLSQP, SLP e alcance do ótimo |
+| 07:00–08:00 | Anderson | Integração, estoque e evidências |
+| 08:00–09:00 | Anderson | Economia, leite e 43 sem convergência |
+| 09:00–10:00 | Ambos | Bezerros, NRC/NASEM, autoria e limitações |
 
-Ambos devem estudar o [banco completo](perguntas_e_respostas.md) e saber localizar os diários, summaries e XML. Não ocultar os 43 encerramentos sem convergência nem as reprovações de bezerros.
+Use as [respostas curtas](perguntas_e_respostas.md). Diferencie resultado observado, hipótese e limitação. Se faltar informação, indique a evidência a consultar; não invente justificativas. Falhas de CI não anulam automaticamente os XML locais, mas impedem afirmar que todas as verificações remotas passaram.

@@ -1,0 +1,10 @@
+{
+  "missing": [],
+  "formatting": [
+    {
+      "file": "docs/po_rufas/04-modelagem.md",
+      "mermaid": false,
+      "math": true
+    }
+  ]
+}

@@ -1,15 +1,27 @@
-# Roteiro individual — Sophia
+# Roteiro individual — Sophia · 00:00–02:30
 
-Siga o [cronograma completo](roteiro_completo.md). O conteúdo abaixo pertence à versão dinâmica validada; os roteiros anteriores estão preservados no histórico documental.
+Meta de ensaio: **150 segundos**, com pausas para apontar as equações. A duração real depende do ritmo; cronometre antes da apresentação.
 
-## 00:00–00:45 — Slide 1 — objetivo
+## 00:00–00:45 · Slide 1 · Contexto e objetivo
 
-Nosso projeto integra um otimizador de dietas ao RuFaS. Mantivemos o LP estático e acrescentamos programação linear sequencial no ciclo real da fazenda. O cenário NRC completou 365 dias com formulação, evolução animal, compras, consumo e baixa de estoque. Os dados de composição vêm do simulador; os preços são demonstrativos. A contribuição é uma integração verificável, sem alterar a biologia para criar resultados.
+Bom dia. Somos Sophia e Anderson e este é o PO-RuFaS, nosso projeto de Pesquisa Operacional. O RuFaS é um simulador de sistemas de produção leiteira. Nosso problema é escolher as quantidades de alimentos para atender às exigências nutricionais com o menor custo.
 
-## 01:45–03:00 — Slide 3 — modelos
+Mantivemos o simulador e desenvolvemos a otimização com HiGHS. Temos um cenário estático de um dia e uma integração dinâmica de 365 dias. No cenário NRC validado, o modo exclusivo substituiu as chamadas do otimizador SLSQP original.
 
-No LP estático, as quantidades em matéria natural são as variáveis; composição e metas de PB e NEL são fixas. O custo é a soma de preço vezes quantidade. No modelo dinâmico, o contrato é em matéria seca e as restrições nutricionais originais podem ser não lineares. Calculamos aproximações locais e resolvemos LPs dentro de uma região de confiança. A candidata precisa passar nas funções originais após arredondamento. A busca continua além da primeira aprovação e conserva a melhor solução viável. Os tetos totais de cálcio e fósforo NRC 2005 são iguais para os dois solvers controlados; os requisitos absorvíveis continuam NRC 2001. Ótimo de um LP local não significa ótimo global do modelo não linear.
+## 00:45–02:00 · Slide 2 · Modelo matemático
 
-## 03:00–03:35 — Demonstração — seleção
+Na função objetivo, minimizamos a soma do preço de cada ingrediente multiplicado pela quantidade escolhida. Essas quantidades são as variáveis de decisão.
 
-Em Ingredientes, carregamos o cenário validado com quatro alimentos; a multisseleção preserva os parâmetros e destaca pendências. P e Ca são obrigatórios; NASEM fica avançado e separado do NRC. Em Simulação anual, carregamos as evidências de 365 dias sem reexecutá-las. Os cartões mostram custos e diferenças reais, identificando dinamicamente a estratégia mais econômica. O exclusivo segue sem fallback.
+No modelo estático, usamos quilos de matéria natural por animal e por dia. Os coeficientes representam a composição dos alimentos; os limites representam exigências nutricionais, estoque e inclusão. Precisamos respeitar matéria seca, proteína, energia, fibra, fósforo e cálcio absorvíveis.
+
+Como os coeficientes são fixos, o custo e as restrições formam um problema de programação linear, resolvido pelo HiGHS.
+
+No modelo dinâmico, parte dos cálculos nutricionais depende da própria dieta. Usamos programação linear sequencial: construímos aproximações locais, resolvemos LPs e conferimos a candidata nas funções originais. Limitamos o tamanho das mudanças e guardamos a melhor solução viável.
+
+O SLSQP trabalha diretamente com restrições não lineares locais. O ótimo de um LP não garante o ótimo global do modelo dinâmico.
+
+## 02:00–02:30 · Slide 3 · Integração e transição
+
+No ciclo anual, o RuFaS atualiza as exigências, chama a formulação e avalia a dieta. Depois registra alimentação, consumo e baixa de estoque, acumulando o custo e avançando para o próximo dia. O contrato nativo usa matéria seca, com conversão explícita de unidades.
+
+Agora o Anderson vai mostrar o cenário de um dia e carregar os resultados anuais que já calculamos, sem esperar outra simulação de 365 dias.

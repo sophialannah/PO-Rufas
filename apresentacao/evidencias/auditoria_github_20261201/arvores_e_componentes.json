@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "local_main": "f77e634374a74bdff3c715a91d9ec3929db72dd4",
+  "remote_main": "f77e634374a74bdff3c715a91d9ec3929db72dd4",
+  "published_commit": "b4e7c9f3ddd51a18cceca6902833827ae13390d2",
+  "published_tree": "0eaf256331877c12764b2c41f92507855193f496",
+  "main_tree": "0eaf256331877c12764b2c41f92507855193f496",
+  "trees_identical": true,
+  "tracked_files": 1627,
+  "components": [
+    "RUFAS/biophysical/animal/ration/linear_diet.py",
+    "RUFAS/biophysical/animal/ration/dynamic_linear_optimizer.py",
+    "experiments/annual.py",
+    "frontend/app.py",
+    "frontend/annual.py",
+    "frontend/annual_history.py",
+    "frontend/usability.py",
+    "frontend/requirements.txt",
+    "pyproject.toml",
+    "constraints-po-rufas.txt",
+    "COPYING.txt",
+    "COPYING.LESSER.txt",
+    "evidencias/frontend_final/usability_full_suite.xml",
+    "docs/po_rufas/12-manual.md",
+    "docs/po_rufas/01-contextualizacao.md",
+    "docs/po_rufas/02-fundamentacao.md",
+    "docs/po_rufas/03-dados.md",
+    "docs/po_rufas/04-modelagem.md",
+    "docs/po_rufas/05-restricoes.md",
+    "docs/po_rufas/06-implementacao.md",
+    "docs/po_rufas/07-integracao.md",
+    "docs/po_rufas/08-minerais.md",
+    "docs/po_rufas/09-comparacao.md",
+    "docs/po_rufas/10-resultados.md",
+    "docs/po_rufas/11-testes.md",
+    "docs/po_rufas/12-manual.md",
+    "docs/po_rufas/13-limitacoes.md",
+    "docs/po_rufas/14-referencias.md"
+  ],
+  "missing_files": [],
+  "chapters": 14,
+  "licenses": [
+    {
+      "path": "COPYING.txt",
+      "git_sha256": "3743f7a4ab5132f7dbeb88e68097657ab8374e74b46b6402efbe80ccfb1b6488",
+      "recovered_windows_sha256": "2e8578f16b6ea265412166e8b4b1da045fcc11f28db03d664908410124a2f01e",
+      "content_matches_after_line_ending_normalization": true
+    },
+    {
+      "path": "COPYING.LESSER.txt",
+      "git_sha256": "cfbd94ea9bfe6d0809fd2bebe2e0979cc8de9aca77f1a49eae11c474400e309e",
+      "recovered_windows_sha256": "cfb70a2be6b545997020a3b024d0adcb1a4f06cd4bf1029e5a24ee7825a1785a",
+      "content_matches_after_line_ending_normalization": true
+    }
+  ],
+  "junit": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "969",
+    "time": "362.665",
+    "timestamp": "2026-11-28T00:47:33.243291-03:00"
+  }
+}

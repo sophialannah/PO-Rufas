@@ -1,12 +1,11 @@
-# Cartões de consulta — versão final
+# Cartões de consulta · 01/12/2026
 
-- **00:00–00:45 · Sophia:** Slide 1 — objetivo.
-- **00:45–01:45 · Anderson:** Slide 2 — arquitetura.
-- **01:45–03:00 · Sophia:** Slide 3 — modelos.
-- **03:00–03:35 · Sophia:** Demonstração — seleção.
-- **03:35–04:25 · Anderson:** Demonstração — resultado.
-- **04:25–05:00 · Anderson:** Slide 4 — validação e limites.
+**Sophia 00:00–02:30:** RuFaS → objetivo mínimo custo → x em kg MN → composição e limites fixos → LP HiGHS → aproximações locais no dinâmico → avaliação original → consumo e estoque.
 
-365 dias · 2.319,34875854 versus 2.316,45106770 UM · redução 0,1249355% · 140.223,666523 kg leite · 1.002 HiGHS/zero SLSQP no exclusivo · 959 convergentes/43 viáveis sem convergência · 998 curral-dias adultos aprovados · 252 registros de bezerros não aprovados em cada estratégia · 969 testes.
+**Anderson 02:30–05:00:** cenário 1/44/167/231 → período 1 dia → executar → dieta/custo/parecer → carregar ano arquivado → cartões e gráficos → slide 4 e conclusão.
 
-Preços demonstrativos. Sem ótimo global não linear, sem superioridade universal e sem aprovação do rebanho inteiro. [Roteiro](roteiro_completo.md).
+**Números:** 365 dias; 2.319,34875854 versus 2.316,45106770 UM; diferença 2,89769084 UM; redução 0,1249355%; leite 140.223,666523 kg em ambos. 1.002 HiGHS/zero SLSQP exclusivo; 959 convergentes/43 viáveis sem convergência. Adultos aprovados: 362 versus 998; bezerros não aprovados: 252 por estratégia. Testes: 969.
+
+**Limites:** preços demonstrativos; sem superioridade universal, ótimo global dinâmico ou aprovação de todo o rebanho. Resíduos numéricos SLSQP não provam déficit importante. Não reexecutar o ano.
+
+**Arguição 05:00–10:00:** ambos respondem; consultar [perguntas](perguntas_e_respostas.md) e [fontes](resultados_validados.md).

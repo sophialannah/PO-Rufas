@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "static_period_days": 1,
+  "source": "Interface Streamlit real; evidências anuais arquivadas, sem nova simulação",
+  "files": [
+    "ingredientes.png",
+    "cenario_validado.png",
+    "otimizacao_nrc.png",
+    "nasem_avancado.png",
+    "resultado_estatico.png",
+    "dieta_estatica.png",
+    "comparacao_economica.png",
+    "resultados_arquivados.png",
+    "graficos_exclusivo.png"
+  ]
+}

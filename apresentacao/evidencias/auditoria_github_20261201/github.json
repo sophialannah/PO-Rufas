@@ -1,0 +1,51 @@
+{
+  "pr": {
+    "number": 11,
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-28T04:38:11Z",
+    "merge_commit_sha": "f77e634374a74bdff3c715a91d9ec3929db72dd4"
+  },
+  "checks": [
+    {
+      "name": "SonarCloud Code Analysis",
+      "url": "https://sonarcloud.io/dashboard?id=sophialannah_PO-Rufas&branch=main",
+      "summary": "Failed conditions  \n![](https://sonarsource.github.io/sonarcloud-github-static-resources/v2/common/failed.svg '') [C Reliability Rating on New Code](https://sonarcloud.io/project/issues?id=sophialannah_PO-Rufas&branch=main&issueStatuses=OPEN,CONFIRMED&sinceLeakPeriod=true) (required ≥ A)  \n  \n[See analysis details on SonarQube Cloud](https://sonarcloud.io/dashboard?id=sophialannah_PO-Rufas&branch=main)\n\n##   \n![](https://sonarsource.github.io/sonarcloud-github-static-resources/v2/common/light_bulb.svg '') Catch issues before they fail your Quality Gate with our IDE extension ![](https://sonarsource.github.io/sonarcloud-github-static-resources/v2/common/sonarlint.svg '') [SonarQube for IDE](https://www.sonarsource.com/products/sonarlint/features/connected-mode/?referrer=pull-request)\n\n",
+      "annotations": []
+    },
+    {
+      "name": "build",
+      "url": "https://github.com/sophialannah/PO-Rufas/actions/runs/45500757509/job/138823089305",
+      "summary": null,
+      "annotations": [
+        {
+          "path": ".github",
+          "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, peaceiris/actions-gh-pages@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        },
+        {
+          "path": ".github",
+          "message": "Action failed with \"The process '/usr/bin/git' failed with exit code 128\""
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "name": "Build and Deploy Sphinx Docs",
+      "url": "https://github.com/sophialannah/PO-Rufas/actions/runs/45500757509",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "build",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Deploy to GitHub Pages",
+              "conclusion": "failure"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

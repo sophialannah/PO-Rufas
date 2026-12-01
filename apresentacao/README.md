@@ -1,34 +1,37 @@
-# Apresentação acadêmica vigente — PO-RuFaS
+# Apresentação acadêmica vigente · PO-RuFaS
 
-**Sophia Lannah Beatriz Ferreira de Sousa e Anderson Alberto da Costa Silva.** Quatro slides, cinco minutos de exposição/demonstração e cinco minutos adicionais de perguntas.
+**Sophia Lannah Beatriz Ferreira de Sousa e Anderson Alberto da Costa Silva — Pesquisa Operacional.**
 
-O tema central é a integração dinâmica de 365 dias, com programação linear sequencial no RuFaS NRC. O LP estático de coeficientes fixos continua como exemplo e estudo complementar. A aplicação já realiza o ciclo diário e a baixa real de estoque.
+Versão de 01/12/2026: quatro slides 16:9, **cinco minutos incluindo demonstração**, igualmente divididos em 2min30 por integrante, e **cinco minutos de arguição**.
 
-## Material vigente
+## Material final
 
-- [PowerPoint vigente — interface final e 969 testes](apresentacao_po_rufas_frontend_final.pptx). O [deck anterior](apresentacao_po_rufas_final.pptx) permanece histórico, com 954 testes.
-- [Roteiro completo e cronograma](roteiro_completo.md).
-- [Fala de Sophia](roteiro_sophia.md) e [fala de Anderson](roteiro_anderson.md).
-- [Guia da demonstração web](guia_demonstracao_web.md) e [alternativa terminal](guia_demonstracao.md).
-- [Resultados oficiais](resultados_validados.md), [cartões](cartoes_consulta.md), [perguntas](perguntas_e_respostas.md), [arguição](simulacao_arguicao.md) e [checklist](checklist_apresentacao.md).
+- [PowerPoint final](apresentacao_po_rufas_final.pptx) e [PDF final](apresentacao_po_rufas_final.pdf).
+- [Roteiro completo](roteiro_completo.md), [Sophia](roteiro_sophia.md) e [Anderson](roteiro_anderson.md).
+- [Demonstração web](guia_demonstracao_web.md), [checklist](checklist_apresentacao.md), [perguntas](perguntas_e_respostas.md) e [arguição](simulacao_arguicao.md).
+- [Resultados e fontes](resultados_validados.md), [cartões](cartoes_consulta.md) e [auditoria do GitHub](../docs/auditoria_github_final.md).
+- [Prévias do PowerPoint](previas_final_20261201/) e [páginas renderizadas do PDF](previas_pdf_20261201/).
+- [Capturas reais alternativas](evidencias/demonstracao_20261201/manifesto.json).
 
-## Números para apresentar
+## Estrutura
 
-365 dias; SLSQP controlado 2.319,34875854 UM; HiGHS exclusivo 2.316,45106770 UM; redução demonstrativa 0,1249355%; leite 140.223,666523 kg em ambos; 1.002 formulações HiGHS e zero SLSQP no exclusivo; 959 convergentes e 43 viáveis sem convergência; 998 curral-dias adultos aprovados; 969 testes.
+1. Contextualização: RuFaS, custo mínimo e substituição funcional no cenário NRC.
+2. Pesquisa Operacional: objetivo, variáveis, parâmetros, restrições, LP/HiGHS e SLP versus SLSQP.
+3. Integração: cenário individual estático, ciclo diário e demonstração de um dia + ano arquivado.
+4. Resultados: comparação controlada, convergência, 969 testes e limites científicos.
 
-Sempre informar os **252 curral-dias de bezerros não aprovados em cada estratégia** e as limitações dos indicadores comuns. Não dizer que todo o rebanho foi aprovado, que o ótimo não linear é global ou que há vantagem econômica universal.
+Os tempos são metas de ensaio, não uma gravação cronometrada. Não executar 365 dias ao vivo. A demonstração executa somente o cenário estático e carrega evidências anuais reais. Manter o parecer completo; não tratar ótimo do LP como certificação nutricional.
 
-## Executar e gerar
+## Números oficiais
 
-Na raiz: `frontend/iniciar_frontend.bat`. Na demonstração de 35 segundos, carregue o cenário de quatro ingredientes e os resultados anuais já calculados. Mostre a identificação de evidência arquivada e os cartões econômicos. Novas simulações mantêm cinco opções, incluindo a comparação exclusiva sem fallback. Preserve cinco minutos de exposição/demonstração e cinco de arguição. A base de 954 foi reproduzida em cópia isolada; os 15 casos adicionais foram verificados na revisão de usabilidade, totalizando 969.
+365 dias; custos 2.319,34875854 e 2.316,45106770 UM; redução 0,1249355%; leite 140.223,666523 kg em ambas as estratégias. Exclusivo: 1.002 HiGHS, zero SLSQP/fallback, 959 convergentes e 43 viáveis sem convergência. Adultos: 362 curral-dias aprovados no SLSQP e 998 no HiGHS; reprovações numéricas não equivalem automaticamente a déficit relevante. Bezerros: 252 registros não aprovados em cada estratégia.
 
-Para gerar novamente o deck final, instale as dependências opcionais e escolha um nome novo:
+969 testes na suíte relevante; reprodução isolada anterior da base de 954 e 15 casos adicionais na revisão de usabilidade. Preços demonstrativos; não afirmar superioridade universal, ótimo global dinâmico ou aprovação de todo o rebanho.
 
-```powershell
-.\.venv\Scripts\python.exe -m pip install -c constraints-po-rufas.txt -r apresentacao/requirements.in
-.\.venv\Scripts\python.exe -m apresentacao.gerar_versao_final --output output/apresentacao_revisada.pptx
-```
+## Reprodução dos materiais
 
-Os arquivos apresentacao_rufas_5min.pptx/.pdf, geradores antigos e prévias são **históricos**, preservados sem representar a versão vigente. Não execute os geradores históricos para recriar estes novos roteiros. As cópias textuais anteriores estão no [manifesto documental](../evidencias/publicacao/historico_documental/manifesto.json).
+O gerador desta revisão é `python -m apresentacao.gerar_apresentacao_academica`, com python-pptx e Matplotlib do ambiente. As equações são imagens de MathText embutidas, preservando legibilidade no PowerPoint e PDF. O PDF foi exportado pelo Microsoft PowerPoint e inspecionado após renderização. Em Windows com PowerPoint instalado, o script [exportar_apresentacao_final.ps1](exportar_apresentacao_final.ps1) exporta PDF/prévias e registra a checagem de altura dos textos. A renderização de inspeção do PDF usou ferramenta isolada em output/, sem alterar dependências do projeto.
 
-[Manual completo](../docs/po_rufas/12-manual.md) · [Evidências oficiais](../evidencias/correcao_dinamica/README.md) · [Preparação para publicação](../evidencias/publicacao/README.md).
+O deck anterior com o mesmo nome foi preservado em [histórico](evidencias/historico_20261201/). Os arquivos `apresentacao_po_rufas_frontend_final.pptx`, `apresentacao_rufas_5min.pptx/.pdf` e os geradores anteriores são históricos; não os use para recriar a entrega vigente.
+
+Esta revisão ainda é local. Nenhum commit, push ou merge foi feito; o procedimento sugerido consta na auditoria.
